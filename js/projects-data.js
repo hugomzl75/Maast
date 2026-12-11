@@ -82,7 +82,7 @@ const PROJECTS = [
     plans: [{ file: "plan.jpg", label: "Plan masse" }],
     description: {
       lieu: "Avenue du Général-Patton / rue Louis-et-Edouard-Gérard, Crouy (02)",
-      moe: "maast.a, associé à Pouget-Delasalle architectes, mandataire — BET fluides et thermique : FTE",
+      moe: "maast.a et Pouget-Delasalle architectes, mandataires — BET fluides et thermique : FTE",
       programme: "Reconversion de la friche urbaine Pecquet-Tesson et construction de 45 logements.",
       surface: "3 000 m² SHON",
       cout: "4 M€ HT",
@@ -108,14 +108,14 @@ const PROJECTS = [
   },
   // Programmes mixtes & équipements
   {
-    slug: "vaucouleurs", title: "158 logements + commerces | Paris Habitat | Paris 11", group: "equipements", photoCount: 4,
+    slug: "vaucouleurs", title: "158 logements + commerces | Paris Habitat | Paris 11", group: "equipements", photoCount: 3,
     plans: [{ file: "plan.jpg", label: "Plan masse" }],
     description: {
       lieu: "Rues de Vaucouleurs, de la Fontaine-aux-Rois, de l'Orillon et du Moulin-Joly, Paris 11e",
       moe: `${MANDATAIRE} — BET études : TPF Ingénierie, BET chantier : COTEC Ingénierie`,
       programme: "Opération de réhabilitation de logements rues de Vaucouleurs, de la Fontaine aux Rois, de l'Orillon et du Moulin Joly.",
       surface: "12 770 m²",
-      cout: "4,3 M€ HT",
+      cout: "7,3 M€ HT",
     },
   },
   {
@@ -146,7 +146,6 @@ const PROJECTS = [
   },
   {
     slug: "guebwiller", title: "EHPAD de 120 lits | HCC | Guebwiller", group: "equipements", photoCount: 4,
-    cover: 2,
     plans: [{ file: "plan.jpg", label: "Plan masse" }],
     description: {
       lieu: "Guebwiller (68)",
@@ -187,7 +186,7 @@ const PROJECTS = [
     },
   },
   {
-    slug: "jean-viollet", title: "EHPAD de 82 lits + 27 logements | SAHLM du Moulin Vert | la Courneuve", group: "equipements", photoCount: 7,
+    slug: "jean-viollet", title: "EHPAD de 82 lits + 27 logements | SAHLM du Moulin Vert | la Courneuve", group: "equipements", photoCount: 6,
     plans: [{ file: "plan.jpg", label: "Plan masse" }],
     description: {
       lieu: "Allée des Pléiades, La Courneuve (93)",
@@ -230,7 +229,7 @@ const PROJECTS = [
     },
   },
   {
-    slug: "opera-bastille", title: "Fermeture de façade | OPERA dE PARIS | Paris 4", group: "equipements", photoCount: 4,
+    slug: "opera-bastille", title: "Fermeture de façade | OPERA dE PARIS | Paris 4", group: "equipements", photoCount: 5,
     plans: [{ file: "plan.jpg", label: "Plan RDC" }],
     creditsLabel: "crédits images",
     description: {
@@ -238,14 +237,13 @@ const PROJECTS = [
     },
   },
   {
-    slug: "rueil", title: "Espace cinématographique | Groupe SOPIC | Rueil Malmaison", group: "equipements", photoCount: 6,
-    cover: 2,
+    slug: "rueil", title: "Espace cinématographique | Groupe SOPIC | Rueil Malmaison", group: "equipements", photoCount: 4,
     plans: [{ file: "plan.jpg", label: "Plan de situation" }],
     creditsLabel: "crédits images",
     description: {
       lieu: "Rueil-Malmaison (92)",
-      moe: MANDATAIRE,
-      programme: "Inventons la Métropole du Grand Paris « La Lanterne » — construction d'un espace cinématographique, d'une halle gourmande, de salles de sport et d'une terrasse agricole. Concours en 2017.",
+      moe: "maast.a, architecte — Promoteur : SOPIC, AMO environnemental : Elements Ingénierie, Exploitants : BILTOKI et NEONESS",
+      programme: "Inventons la Métropole du Grand Paris « La Lanterne » — construction d'un espace cinématographique, d'une halle gourmande, de salles de sport et d'une terrasse agricole. Concours.",
       credits: "Artefactory",
     },
   },
