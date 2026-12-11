@@ -9,6 +9,13 @@ function initPageTransition() {
     requestAnimationFrame(() => el.classList.add("revealed"));
   });
 
+  // Browsers restoring this page from the back/forward cache (e.g. after
+  // pressing "back") skip JS re-execution, so the overlay can stay stuck
+  // in its pre-navigation "hidden" state. Force it visible again.
+  window.addEventListener("pageshow", (e) => {
+    if (e.persisted) el.classList.add("revealed");
+  });
+
   document.querySelectorAll("a.js-transition").forEach((a) => {
     a.addEventListener("click", (e) => {
       const href = a.getAttribute("href");
